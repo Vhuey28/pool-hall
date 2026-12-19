@@ -1,0 +1,25 @@
+{
+  "note": "Portrait slideshow for the About section. Drop .jpg/.png/.webp/.gif files in this folder, then run: python3 tools/build_manifests.py",
+  "items": [
+    {
+      "src": "01-thagr8.jpg",
+      "caption": "ThaGr8"
+    },
+    {
+      "src": "02-late.png",
+      "caption": "Lately (2024)"
+    },
+    {
+      "src": "03-money-circulation.jpg",
+      "caption": "Money Circulation (2021)"
+    },
+    {
+      "src": "04-last-shot.jpg",
+      "caption": "Last Shot EP (2021)"
+    },
+    {
+      "src": "05-wrong.jpg",
+      "caption": "Wrong (2026)"
+    }
+  ]
+}

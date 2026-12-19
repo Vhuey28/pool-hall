@@ -1,0 +1,114 @@
+{
+ "note": "Behind-the-scenes rack. Each item = one pool ball (15 per rack; more items = more racks). Drop photos/videos in this folder and run: python3 tools/build_manifests.py — or list remote URLs here. Current items are licensed Pexels stock placeholders.",
+ "items": [
+  {
+   "src": "01- booth.MOV",
+   "type": "video",
+   "thumb": "https://images.pexels.com/photos/122635/pexels-photo-122635.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Vocal booth — late session",
+   "credit": "Kaique Rocha / Pexels"
+  },
+  {
+   "src": "03-frenzy.MOV",
+   "type": "video",
+   "poster": "https://images.pexels.com/videos/7586491/abstract-adult-advance-women-amplify-women-7586491.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "thumb": "https://images.pexels.com/videos/7586491/abstract-adult-advance-women-amplify-women-7586491.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "caption": "Mix session — riding the faders",
+   "credit": "Los Muertos Crew / Pexels"
+  },
+  {
+   "src": "07-bts.jpeg",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/15473887/pexels-photo-15473887.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Recoding by the water",
+   "credit": "Valeriya Kobzar / Pexels"
+  },
+  {
+   "src": "08-car.jpeg",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/8132761/pexels-photo-8132761.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Cans on — one more take",
+   "credit": "Anna Pou / Pexels"
+  },
+  {
+   "src": "04-frenzy2.MOV",
+   "type": "video",
+   "thumb": "https://images.pexels.com/photos/10063279/pexels-photo-10063279.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Vibing out",
+   "credit": "Faruk Tokluoğlu / Pexels"
+  },
+  {
+   "src": "05-wong.MOV",
+   "type": "video",
+   "poster": "https://images.pexels.com/videos/6253877/pexels-photo-6253877.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "thumb": "https://images.pexels.com/videos/6253877/pexels-photo-6253877.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "caption": "Wrong",
+   "credit": "Tima Miroshnichenko / Pexels"
+  },
+  {
+   "src": "06-mer.MOV",
+   "type": "video",
+   "thumb": "https://images.pexels.com/photos/37109728/pexels-photo-37109728.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Great vibes in the hall",
+   "credit": "Æmyr Sahli / Pexels"
+  },
+  {
+   "src": "08-team.PNG",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/15473886/pexels-photo-15473886.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Eight ball, corner pocket",
+   "credit": "Valeriya Kobzar / Pexels"
+  },
+  {
+   "src": "10-pool.jpg",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/12788538/pexels-photo-12788538.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Pool Hall team",
+   "credit": "Adeemproduction / Pexels"
+  },
+  {
+   "src": "11-booth.MOV",
+   "type": "video",
+   "poster": "https://images.pexels.com/videos/8197848/pexels-photo-8197848.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "thumb": "https://images.pexels.com/videos/8197848/pexels-photo-8197848.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "caption": "Building the rhyme",
+   "credit": "RDNE Stock project / Pexels"
+  },
+  {
+   "src": "https://images.pexels.com/photos/3101522/pexels-photo-3101522.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/3101522/pexels-photo-3101522.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Mic check",
+   "credit": "Luis Quintero / Pexels"
+  },
+  {
+   "src": "https://images.pexels.com/photos/5749187/pexels-photo-5749187.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/5749187/pexels-photo-5749187.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "3 AM — still cooking",
+   "credit": "Bert Christiaens / Pexels"
+  },
+  {
+   "src": "https://videos.pexels.com/video-files/6236888/6236888-hd_1280_720_25fps.mp4",
+   "type": "video",
+   "poster": "https://images.pexels.com/videos/6236888/pexels-photo-6236888.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "thumb": "https://images.pexels.com/videos/6236888/pexels-photo-6236888.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "caption": "Between takes — rack 'em",
+   "credit": "Majd Sheikh / Pexels"
+  },
+  {
+   "src": "https://images.pexels.com/photos/2364381/pexels-photo-2364381.jpeg?auto=compress&cs=tinysrgb&w=1600",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/2364381/pexels-photo-2364381.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "First verse, first take",
+   "credit": "Ficky / Pexels"
+  },
+  {
+   "src": "https://images.pexels.com/photos/31512997/pexels-photo-31512997.png?auto=compress&cs=tinysrgb&w=1600",
+   "type": "image",
+   "thumb": "https://images.pexels.com/photos/31512997/pexels-photo-31512997.png?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "caption": "Last call at the table",
+   "credit": "Amonik / Pexels"
+  }
+ ]
+}

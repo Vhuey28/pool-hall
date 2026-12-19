@@ -1,0 +1,287 @@
+{
+ "artist": {
+  "name": "ThaGr8",
+  "id": "6ALnqaM628eB3devIQcOUk"
+ },
+ "updated": "2026-12-18",
+ "source": "open.spotify.com/artist/6ALnqaM628eB3devIQcOUk/discography/all",
+ "releases": [
+  {
+   "id": "7bvVL5hvaxXWtLeCvd4euE",
+   "title": "Wrong",
+   "type": "single",
+   "date": "2026-09-17",
+   "tracks": 1,
+   "seconds": 136,
+   "art": "2137790f44846fed902b2150",
+   "tracklist": [
+    "Wrong"
+   ]
+  },
+  {
+   "id": "0S3UlxruPTLCTMVNEnUFhD",
+   "title": "WTW",
+   "type": "single",
+   "date": "2026",
+   "tracks": 1,
+   "seconds": 159,
+   "art": "02cb09a888b910c44fcbbc02",
+   "tracklist": [
+    "WTW"
+   ]
+  },
+  {
+   "id": "0ERbN1BJxWCYTrgVzzfoJK",
+   "title": "Spanish Latte",
+   "type": "single",
+   "date": "2026",
+   "tracks": 1,
+   "seconds": 145,
+   "art": "2c1c33303f5067c4f55fa698",
+   "tracklist": [
+    "Spanish Latte"
+   ]
+  },
+  {
+   "id": "6P5kIiklQl9QFCxrQqMONz",
+   "title": "Panzanella",
+   "type": "single",
+   "date": "2025",
+   "tracks": 1,
+   "seconds": 163,
+   "art": "2fa7746bfabcd8f7f52a9aa1",
+   "tracklist": [
+    "Panzanella"
+   ]
+  },
+  {
+   "id": "28GPl5Hlb25AtIdtc271io",
+   "title": "Imported",
+   "type": "single",
+   "date": "2025-09-18",
+   "tracks": 1,
+   "seconds": 144,
+   "art": "98f6a02ff98fa4bdb5e7c002",
+   "tracklist": [
+    "Imported"
+   ]
+  },
+  {
+   "id": "466jjV4UJS3pnSGwWWC4rA",
+   "title": "Different Breed",
+   "type": "single",
+   "date": "2025",
+   "tracks": 1,
+   "seconds": 146,
+   "art": "41deba378c59884885bd2538",
+   "tracklist": [
+    "Different Breed"
+   ]
+  },
+  {
+   "id": "7sWeZkrA1MfWbAWKEi89QS",
+   "title": "Lately",
+   "type": "album",
+   "date": "2024-05-17",
+   "tracks": 10,
+   "seconds": 1368,
+   "art": "e4c5776259f05364e31491aa",
+   "tracklist": [
+    "Bamboo Shoot",
+    "Show Off",
+    "Caribbean",
+    "Hectic",
+    "Spliff Interlude",
+    "Change Directions",
+    "Riches",
+    "Arugula Salad",
+    "Timezone",
+    "Mogul"
+   ]
+  },
+  {
+   "id": "2bTP068OjX5NCbemfYynh6",
+   "title": "Be Here 4 You",
+   "type": "single",
+   "date": "2023",
+   "tracks": 1,
+   "seconds": 145,
+   "art": "11dcb3d3cac74fa855f20173",
+   "tracklist": [
+    "Be Here 4 You"
+   ]
+  },
+  {
+   "id": "0dkWGQbmHJ9N5ynhlMySCN",
+   "title": "Dashboard",
+   "type": "single",
+   "date": "2023",
+   "tracks": 1,
+   "seconds": 160,
+   "art": "777c15bfa7a3d1cf4700c52a",
+   "tracklist": [
+    "Dashboard"
+   ]
+  },
+  {
+   "id": "3aBj8RTudDmvCJkWxbdjBA",
+   "title": "Plus 1",
+   "type": "single",
+   "date": "2023-01-11",
+   "tracks": 1,
+   "seconds": 225,
+   "art": "60825092cded23c65db510cf",
+   "tracklist": [
+    "Plus 1"
+   ]
+  },
+  {
+   "id": "7wJVudR4eVwmQbneWcEfLm",
+   "title": "Schedule",
+   "type": "single",
+   "date": "2022",
+   "tracks": 1,
+   "seconds": 145,
+   "art": "a9d11d0755bda630a7ede122",
+   "tracklist": [
+    "Schedule"
+   ]
+  },
+  {
+   "id": "6Jxcujo9sZkRuHhFrSFF7W",
+   "title": "Green Plum",
+   "type": "single",
+   "date": "2022-04-11",
+   "tracks": 1,
+   "seconds": 161,
+   "art": "bbfff88ba30c37508dba6124",
+   "tracklist": [
+    "Green Plum"
+   ]
+  },
+  {
+   "id": "5kc1yOIkK8v9DNRWB618jn",
+   "title": "Money Circulation",
+   "type": "album",
+   "date": "2021-08-19",
+   "tracks": 12,
+   "seconds": 1844,
+   "art": "bf5f03acc54d63fac9961e98",
+   "tracklist": [
+    "Lay Low",
+    "Young DB",
+    "The Road",
+    "Gamble",
+    "Dangerous",
+    "Sucka Side",
+    "Make A Toast",
+    "Outcome",
+    "Laura Charles",
+    "Zazalini Talk",
+    "Scheming",
+    "Blackjack"
+   ]
+  },
+  {
+   "id": "129GkO8nwGLqb4llOfxIdk",
+   "title": "Mind",
+   "type": "single",
+   "date": "2021",
+   "tracks": 1,
+   "seconds": 152,
+   "art": "b56b9aa2b8fb0421556cca78",
+   "tracklist": [
+    "Mind"
+   ]
+  },
+  {
+   "id": "47zG3tQ1733Pg6A0dotzOr",
+   "title": "Problems",
+   "type": "single",
+   "date": "2021",
+   "tracks": 1,
+   "seconds": 195,
+   "art": "4ed8d2f8fc56f1894b05bef4",
+   "tracklist": [
+    "Problems"
+   ]
+  },
+  {
+   "id": "1e7w5CufA9vpYn0m7g3UoC",
+   "title": "Day Started",
+   "type": "single",
+   "date": "2021",
+   "tracks": 1,
+   "seconds": 111,
+   "art": "6998bd1314f404cc4903017d",
+   "tracklist": [
+    "Day Started"
+   ]
+  },
+  {
+   "id": "2lCWCnfVXaear6ybM6FK0p",
+   "title": "Last Shot",
+   "type": "ep",
+   "date": "2021-01-04",
+   "tracks": 6,
+   "seconds": 912,
+   "art": "06777ca56d3a93fcf975a5cc",
+   "tracklist": [
+    "All Cash",
+    "Bloc",
+    "2 Tha Face",
+    "Call Me",
+    "Focus",
+    "8-Ball"
+   ]
+  },
+  {
+   "id": "1kNHxfxPYRpa1zxcpjdvKM",
+   "title": "Insane",
+   "type": "single",
+   "date": "2020",
+   "tracks": 1,
+   "seconds": 189,
+   "art": "066cbdc8a33406e8321d100c",
+   "tracklist": [
+    "Insane"
+   ]
+  },
+  {
+   "id": "2HaQ5pcCAjMaNPwc8h758r",
+   "title": "Wya",
+   "type": "single",
+   "date": "2020",
+   "tracks": 1,
+   "seconds": 89,
+   "art": "c448860d724b7205696b64c2",
+   "tracklist": [
+    "Wya"
+   ]
+  },
+  {
+   "id": "4u7WxMzBDLmKWtDeL7m0Ls",
+   "title": "Different",
+   "type": "single",
+   "date": "2019",
+   "tracks": 1,
+   "seconds": 140,
+   "art": "0ad5394162fef35a3ae3d61f",
+   "tracklist": [
+    "Different"
+   ]
+  },
+  {
+   "id": "03KiswnIBDrPhAN19XRnh4",
+   "title": "What I Want",
+   "type": "single",
+   "date": "2019",
+   "tracks": 1,
+   "seconds": 197,
+   "art": "62196a4679b9ee00b34b0ecd",
+   "tracklist": [
+    "What I Want"
+   ]
+  }
+ ]
+}
