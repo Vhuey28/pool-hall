@@ -75,24 +75,24 @@
    "credit": "RDNE Stock project / Pexels"
   },
   {
-   "src": "https://images.pexels.com/photos/3101522/pexels-photo-3101522.jpeg?auto=compress&cs=tinysrgb&w=1600",
-   "type": "image",
-   "thumb": "https://images.pexels.com/photos/3101522/pexels-photo-3101522.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "src": "12-avalanche.mov",
+   "type": "video",
+   "thumb": "12-avalanche.mov",
    "caption": "Mic check",
    "credit": "Luis Quintero / Pexels"
   },
   {
-   "src": "https://images.pexels.com/photos/5749187/pexels-photo-5749187.jpeg?auto=compress&cs=tinysrgb&w=1600",
-   "type": "image",
-   "thumb": "https://images.pexels.com/photos/5749187/pexels-photo-5749187.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "src": "13-studio.mov",
+   "type": "video",
+   "thumb": "13-studio.mov",
    "caption": "3 AM — still cooking",
    "credit": "Bert Christiaens / Pexels"
   },
   {
-   "src": "https://videos.pexels.com/video-files/6236888/6236888-hd_1280_720_25fps.mp4",
+   "src": "14-vides.mov",
    "type": "video",
-   "poster": "https://images.pexels.com/videos/6236888/pexels-photo-6236888.jpeg?auto=compress&cs=tinysrgb&w=640",
-   "thumb": "https://images.pexels.com/videos/6236888/pexels-photo-6236888.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "poster": "14-vides.mov",
+   "thumb": "14-vides.mov",
    "caption": "Between takes — rack 'em",
    "credit": "Majd Sheikh / Pexels"
   },
