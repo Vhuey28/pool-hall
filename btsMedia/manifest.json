@@ -4,22 +4,22 @@
   {
    "src": "01- booth.MOV",
    "type": "video",
-   "thumb": "https://images.pexels.com/photos/122635/pexels-photo-122635.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "thumb": "01- booth.MOV",
    "caption": "Vocal booth — late session",
    "credit": "Kaique Rocha / Pexels"
   },
   {
    "src": "03-frenzy.MOV",
    "type": "video",
-   "poster": "https://images.pexels.com/videos/7586491/abstract-adult-advance-women-amplify-women-7586491.jpeg?auto=compress&cs=tinysrgb&w=640",
-   "thumb": "https://images.pexels.com/videos/7586491/abstract-adult-advance-women-amplify-women-7586491.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "poster": "03-frenzy.MOV",
+   "thumb": "03-frenzy.MOV",
    "caption": "Mix session — riding the faders",
    "credit": "Los Muertos Crew / Pexels"
   },
   {
    "src": "07-bts.jpeg",
    "type": "image",
-   "thumb": "https://images.pexels.com/photos/15473887/pexels-photo-15473887.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "thumb": "07-bts.jpeg",
    "caption": "Recoding by the water",
    "credit": "Valeriya Kobzar / Pexels"
   },
@@ -27,50 +27,50 @@
    "src": "08-car.jpg",
    "type": "image",
    "thumb": "08-car.jpg",
-   "caption": "Cans on — one more take",
+   "caption": "Cams on — one more take",
    "credit": "Anna Pou / Pexels"
   },
   {
    "src": "04-frenzy2.MOV",
    "type": "video",
-   "thumb": "https://images.pexels.com/photos/10063279/pexels-photo-10063279.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "thumb": "04-frenzy2.MOV",
    "caption": "Vibing out",
    "credit": "Faruk Tokluoğlu / Pexels"
   },
   {
    "src": "05-wong.MOV",
    "type": "video",
-   "poster": "https://images.pexels.com/videos/6253877/pexels-photo-6253877.jpeg?auto=compress&cs=tinysrgb&w=640",
-   "thumb": "https://images.pexels.com/videos/6253877/pexels-photo-6253877.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "poster": "05-wong.MOV",
+   "thumb": "05-wong.MOV",
    "caption": "Wrong",
    "credit": "Tima Miroshnichenko / Pexels"
   },
   {
    "src": "06-mer.MOV",
    "type": "video",
-   "thumb": "https://images.pexels.com/photos/37109728/pexels-photo-37109728.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "thumb": "06-mer.MOV",
    "caption": "Great vibes in the hall",
    "credit": "Æmyr Sahli / Pexels"
   },
   {
    "src": "08-team.PNG",
    "type": "image",
-   "thumb": "https://images.pexels.com/photos/15473886/pexels-photo-15473886.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "thumb": "08-team.PNG",
    "caption": "Eight ball, corner pocket",
    "credit": "Valeriya Kobzar / Pexels"
   },
   {
    "src": "10-pool.jpg",
    "type": "image",
-   "thumb": "https://images.pexels.com/photos/12788538/pexels-photo-12788538.jpeg?auto=compress&cs=tinysrgb&w=480&h=480&fit=crop",
+   "thumb": "10-pool.jpg",
    "caption": "Pool Hall team",
    "credit": "Adeemproduction / Pexels"
   },
   {
    "src": "11-booth.MOV",
    "type": "video",
-   "poster": "https://images.pexels.com/videos/8197848/pexels-photo-8197848.jpeg?auto=compress&cs=tinysrgb&w=640",
-   "thumb": "https://images.pexels.com/videos/8197848/pexels-photo-8197848.jpeg?auto=compress&cs=tinysrgb&w=640",
+   "poster": "11-booth.MOV",
+   "thumb": "11-booth.MOV",
    "caption": "Building the rhyme",
    "credit": "RDNE Stock project / Pexels"
   },
